@@ -1,5 +1,5 @@
 #Notes:
-* When editing the questionnaire, it will be necessary to create 'pending' components, for example a component can be referenced in a control while it is not yest created. For this, a special component group will be created and attached to the questionnaire. This group will have the reserved id 'PENDING_COMPONENTS'.
+* When editing the questionnaire, it will be necessary to create 'pending' components, for example a component can be referenced in a control while it is not yet created. For this, a special component group will be created and attached to the questionnaire. This group will have the reserved id 'PENDING_COMPONENTS'.
 
 #References:
 * Airbnb [ES6 style guide](https://github.com/airbnb/javascript) and [React style guide](https://github.com/airbnb/javascript/tree/master/react)
@@ -7,3 +7,19 @@
 #Tools of the trade:
 ## Data
 * [DefiantJS](http://www.defiantjs.com/) : XPath for JSON objects. [Status : PENDING]
+
+#How tos
+##Logging
+For logging purpose, we recommend using [our custom logger](https://github.com/InseeFr/Pogues/blob/master/src/js/logger/Logger.js).
+
+Using it is simple as 
+
+```javascript
+var Logger = require('../logger/Logger');
+
+var logger = new Logger('Script', 'Module');
+
+logger.info('hello!') // in the browser console --> [Module][Script] hello!
+```
+
+This logger use the [Config file](https://github.com/InseeFr/Pogues/blob/master/src/js/config/config.js) to actively determine if logging instructions in scripts in a module must be process. If the module or namespace of a script is not in Config.log.activeNamespaces, then logging will not happen.
