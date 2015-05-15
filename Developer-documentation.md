@@ -3,6 +3,7 @@
 
 #References:
 * Airbnb [ES6 style guide](https://github.com/airbnb/javascript) and [React style guide](https://github.com/airbnb/javascript/tree/master/react)
+* [Thinking in React](http://facebook.github.io/react/docs/thinking-in-react.html)
 
 #Tools of the trade:
 ## Data
