@@ -2,9 +2,14 @@ This document provides a description of the design or architectural choices for 
 
 #Overview
 
-Shortly, Pogues is a [Single Page Application](http://en.wikipedia.org/wiki/Single-page_application), meaning most if not all of its business and navigation logic is in the browser.
+The four most important ideas are :
 
-To master complexity, we adopted the Flux pattern, that provides a clean separation of concern and a one-way dataflow :
+1. Pogues is a [Single Page Application](http://en.wikipedia.org/wiki/Single-page_application), meaning most if not all of its business and navigation logic is in the browser.
+
+2. To master complexity, we adopted the Flux pattern, that provides a clean separation of concern and a one-way dataflow :
 
 ![Flux diagram](https://facebook.github.io/flux/img/flux-simple-f8-diagram-explained-1300w.png)
 
+3. The views are [React](https://facebook.github.io/react/) components.
+
+4. Models (i.e. business entities like questionnaire) are expressed through ES6 classes syntax.
