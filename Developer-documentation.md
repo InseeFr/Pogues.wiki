@@ -10,6 +10,9 @@
 * [DefiantJS](http://www.defiantjs.com/) : XPath for JSON objects. [Status : PENDING]
 
 #How tos
+##React
+### Props
+A clean way to document a React component is to start its declaration with the `propTypes` object, making all the usable props explicit. And by the way, it allows props validation. See the [official documentation](https://facebook.github.io/react/docs/reusable-components.html).
 ##Logging
 For logging purpose, we recommend using [our custom logger](https://github.com/InseeFr/Pogues/blob/master/src/js/logger/Logger.js).
 
