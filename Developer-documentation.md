@@ -42,6 +42,8 @@ var Logger = require('../logger/Logger');
 var logger = new Logger('Script', 'Module');
 
 logger.info('hello!') // in the browser console --> [Module][Script] hello!
+
+logger.debug('see my beautiful object', {k:'v'}, ':)');
 ```
 
 This logger use the [Config file](https://github.com/InseeFr/Pogues/blob/master/src/js/config/config.js) to actively determine if logging instructions in scripts in a module must be process. If the module or namespace of a script is not in Config.log.activeNamespaces, then logging will not happen.
