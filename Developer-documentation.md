@@ -32,9 +32,9 @@ React.render(
 
 See the [official documentation](https://facebook.github.io/react/docs/reusable-components.html).
 ##Logging
-For logging purpose, we recommend using [our custom logger](https://github.com/InseeFr/Pogues/blob/master/src/js/logger/Logger.js).
+For logging purposes, we recommend using [our custom logger](https://github.com/InseeFr/Pogues/blob/master/src/js/logger/Logger.js).
 
-Using it is simple as 
+Using it is simple as: 
 
 ```javascript
 var Logger = require('../logger/Logger');
@@ -46,4 +46,4 @@ logger.info('hello!') // in the browser console --> [Module][Script] hello!
 logger.debug('see my beautiful object', {k:'v'}, ':)');
 ```
 
-This logger use the [Config file](https://github.com/InseeFr/Pogues/blob/master/src/js/config/config.js) to actively determine if logging instructions in scripts in a module must be process. If the module or namespace of a script is not in Config.log.activeNamespaces, then logging will not happen.
+This logger uses the [Config file](https://github.com/InseeFr/Pogues/blob/master/src/js/config/config.js) to actively determine if logging instructions in scripts in a module must be processed. If the module or namespace of a script is not in Config.log.activeNamespaces, then logging will not happen.
