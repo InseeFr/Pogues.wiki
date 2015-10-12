@@ -9,6 +9,9 @@
 ## Data
 * [DefiantJS](http://www.defiantjs.com/) : XPath for JSON objects. [Status : PENDING]
 
+## Doc
+* [ESDoc](https://esdoc.org/) : documentation tool for Javascript code [Status : PENDING]
+
 #How tos
 ##React
 ### Props
