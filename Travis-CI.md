@@ -25,11 +25,13 @@ In any case of failure the Pull Request will not be mergeable until the develope
 #### Active Travis-CI repository
 
 * Connect to Travis account
+
 ** Go to 'Organisations' -> 'InseeFr'
 ** Flick the repository switch on 'InseeFr/Pogues'
 ** Add [.travis.yml](https://github.com/InseeFr/Pogues/blob/zenika-dev/.travis.yml) file to your repository
 
 * Configure SauceLab Access
+
 ** Go to 'InseeFr/Pogues' travis's repositiry -> 'More options' -> 'Settings' 
 ** Add 'Environment Variables'
 *** key : 'SAUCE_USERNAME', value: '\[SauceLab account's login\]'
