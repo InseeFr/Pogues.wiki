@@ -1,3 +1,6 @@
+
+[![Build Status](https://travis-ci.org/InseeFr/Pogues.svg?branch=zenika-dev)](https://travis-ci.org/InseeFr/Pogues)
+
 # Travis and Github 
 
 When a new Pull Request is created, Travis-CI will automatically : 
@@ -22,8 +25,16 @@ In any case of failure the Pull Request will not be mergeable until the develope
 #### Active Travis-CI repository
 
 * Connect to Travis account
-** Flick the repository switch on
+** Go to 'Organisations' -> 'InseeFr'
+** Flick the repository switch on 'InseeFr/Pogues'
 ** Add [.travis.yml](https://github.com/InseeFr/Pogues/blob/zenika-dev/.travis.yml) file to your repository
 
 * Configure SauceLab Access
-** Add 
+** Go to 'InseeFr/Pogues' travis's repositiry -> 'More options' -> 'Settings' 
+** Add 'Environment Variables'
+*** key : 'SAUCE_USERNAME', value: '\[SauceLab account's login\]'
+*** key : 'SAUCE_ACCESS_KEY', value: '\[SauceLab account's Access Key ('My Account' -> 'Access Key') \]'
+
+* Launch Process
+
+> Create a Pull Request :)
